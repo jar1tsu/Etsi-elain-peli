@@ -1,0 +1,21 @@
+# Salaisuudet — ÄLÄ KOSKAAN pushaa näitä
+.env
+.env.local
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.Python
+
+# macOS
+.DS_Store
+
+# Editorit
+.vscode/
+.idea/
+*.swp
